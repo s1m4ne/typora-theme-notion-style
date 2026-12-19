@@ -57,6 +57,8 @@
   --code-tooltip-border-color: #dfdfde;
   --code-selection-bg: rgba(35, 131, 226, 0.25);
   --code-selection-color: var(--text-color);
+  --select-text-bg-color: var(--code-selection-bg);
+  --select-text-font-color: var(--code-selection-color);
 
   /* TODO */
   --todo-bg-color: #2483e2;
@@ -91,9 +93,11 @@ img {
 }
 
 /* Selection */
+.in-text-selection,
 ::selection {
   background-color: var(--code-selection-bg);
   color: var(--code-selection-color);
+  text-shadow: none;
 }
 
 .cm-s-inner .CodeMirror-selected,
