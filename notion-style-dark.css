@@ -718,6 +718,10 @@ a {
 }
 
 .outline-expander:before {
+  display: inline-block;
+  width: 1.2em;
+  box-sizing: content-box;
+  text-align: center;
   font-size: 10px;
   padding: 0 4px 0 2px;
   margin-top: -2px;
