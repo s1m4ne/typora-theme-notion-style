@@ -46,6 +46,8 @@
   --link-hover-bg: rgba(127, 179, 255, 0.12);
   --selection-bg: rgba(255, 238, 160, 1);
   --selection-color: rgba(0, 0, 0, 1);
+  --select-text-bg-color: var(--selection-bg);
+  --select-text-font-color: var(--selection-color);
   --highlight-bg: rgba(255, 238, 160, 1);
   --search-highlight-bg: rgba(233, 188, 54, 1);
 
@@ -1017,9 +1019,11 @@ code {
 }
 
 /* Selection and marks. */
+.in-text-selection,
 ::selection {
   background-color: var(--selection-bg);
   color: var(--selection-color);
+  text-shadow: none;
 }
 
 .cm-s-inner .CodeMirror-selected,
